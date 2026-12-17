@@ -1,4 +1,4 @@
-# YourPOS
+# YourPOS MM
 
 **Windows** နှင့် **Android** (ဖုန်း/တက်ဘလက်) များတွင် အင်တာနက်မလိုဘဲ (Offline-First) အသုံးပြုနိုင်သော Point of Sale (POS) စနစ် ဖြစ်ပါသည်။
 
@@ -9,13 +9,13 @@
 
 | Platform | Package | Download |
 | --- | --- | --- |
-| **All Platforms** | Latest Releases Page | [View Latest Release](https://github.com/Orgpg/your_pos_releases/releases/latest) |
-| **Windows** | `YourPOS-Setup-Windows.exe` | [Download Windows Installer](https://github.com/Orgpg/your_pos_releases/releases/latest/download/YourPOS-Setup-Windows.exe) |
-| **Android** | `YourPOS-Android.apk` | [Download Android APK](https://github.com/Orgpg/your_pos_releases/releases/latest/download/YourPOS-Android.apk) |
+| **All Platforms** | Latest Releases Page | [View Latest Release](https://github.com/Orgpg/your_pos_mm_releases/releases/latest) |
+| **Windows** | `YourPOS-Setup-Windows.exe` | [Download Windows Installer](https://github.com/Orgpg/your_pos_mm_releases/releases/latest/download/YourPOS-Setup-Windows.exe) |
+| **Android** | `YourPOS-Android.apk` | [Download Android APK](https://github.com/Orgpg/your_pos_mm_releases/releases/latest/download/YourPOS-Android.apk) |
 
 ---
 
-## YourPOS - မြန်မာဘာသာ အသေးစိတ်
+## YourPOS MM - မြန်မာဘာသာ အသေးစိတ်
 
 ### အဓိက ပါဝင်သော Features များ
 
@@ -29,6 +29,7 @@
   - **ဆိုင်ပိတ်ထားချိန် အရောင်းပိတ်စနစ် (Shop-Closed Sale Lock):** ဆိုင်ပိတ်ထားချိန်တွင် ဈေးခြင်းထဲ ပစ္စည်းထည့်ခြင်း၊ Barcode Scan ဖတ်ခြင်းနှင့် ငွေရှင်းခြင်းတို့ကို အလိုအလျောက် တားဆီးပေးခြင်း
 - **ကုန်ပစ္စည်းနှင့် စတော့စီမံခန့်ခွဲမှု (Inventory)**
   - ကုန်ပစ္စည်းအသစ်ထည့်/ပြင်/ဖျက်ခြင်း၊ ဓာတ်ပုံထည့်ခြင်း၊ Low-stock သတိပေးချက် သတ်မှတ်ခြင်း
+  - Desktop နှင့် Mobile နှစ်မျိုးလုံးတွင် **ပစ္စည်းထည့်မည် (Add Product)** ခလုတ်ကို ရှေ့ဆုံးနေရာတွင် ထားရှိပြီး **အမျိုးအစား (Category)** Filter ဖြင့် သပ်ရပ်စွာ စစ်ထုတ်နိုင်ခြင်း
   - **Excel (`.xlsx`) / CSV Import & Export:** ကုန်ပစ္စည်းစာရင်းများကို အလွယ်တကူ အစုလိုက် ထည့်သွင်း/ထုတ်ယူနိုင်ခြင်း
   - **Stock Audit Log:** စတော့အဝင်/အထွက်၊ ပျက်စီး/ပျောက်ဆုံးနှင့် စာရင်းညှိမှု မှတ်တမ်းအပြည့်အစုံ
 - **အဆိုင်းနှင့် ငွေစာရင်းကိုက် (Shifts)**
@@ -47,10 +48,12 @@
 - **အစီရင်ခံစာနှင့် ကုန်ကျစရိတ် (Reports & Expenses)**
   - ဒီနေ့အရောင်းချုပ် (Daily Summary)၊ Low-stock စာရင်းနှင့် ရက်စွဲအလိုက် စစ်ထုတ်ခြင်း
   - **ကုန်ကျစရိတ် (Expenses)** ထည့်သွင်းခြင်း၊ **အသားတင်အမြတ် (Net Profit)** နှင့် ရောင်းအားအကောင်းဆုံး ပစ္စည်းစာရင်းများ
-- **လုံခြုံရေးနှင့် Backup**
-  - Admin / Staff PIN Login စနစ် (PBKDF2-HMAC-SHA256 + Lockout ကာကွယ်မှု)
-  - SQLite WAL Mode နှင့် Database Backup / Restore
-  - In-App Update စစ်ဆေးဒေါင်းလုဒ်လုပ်နိုင်ခြင်း
+- **လုံခြုံရေး၊ Backup နှင့် စနစ်ပိုင်း (Security, Backup & Updates)**
+  - Admin / Staff PIN Login စနစ် (PBKDF2-HMAC-SHA256 + Lockout ကာကွယ်မှု) နှင့် Role-based Permissions
+  - SQLite WAL Mode၊ Local Database Backup / Restore နှင့် **Auto Backup Scheduler**
+  - **Google Drive Backup & Restore:** Google Drive သို့ Backup သိမ်းဆည်း/ပြန်လည်ရယူနိုင်ခြင်း
+  - **Offline License Activation:** Ed25519 Signed License Key စနစ်
+  - In-App Update စစ်ဆေးဒေါင်းလုဒ်လုပ်နိုင်ခြင်း နှင့် About & Support မှတစ်ဆင့် **In-App Feedback Portal** သို့ တိုက်ရိုက်အကြံပြုချက်ပေးပို့နိုင်ခြင်း
   - မြန်မာ / English နှစ်ဘာသာနှင့် Light / Dark Theme စိတ်ကြိုက်ပြောင်းလဲနိုင်ခြင်း
 
 ### ဆိုင်အမျိုးအစားအလိုက် ပြောင်းလဲနိုင်သော POS စနစ် (Shop-Type Adaptive POS)
@@ -84,14 +87,14 @@
    ![Step 1: Windows SmartScreen Warning](images/01_smartscreen_warning.jpg)
 
 2. **ထည့်သွင်းမည့် Folder ရွေးချယ်ခြင်း (Step 2: Setup Destination Location)**
-   Setup Wizard (v1.4.0) ပေါ်လာပါက YourPOS ထည့်သွင်းမည့် နေရာ (Destination Location) ကို စစ်ဆေးပြီး **Next** ကို နှိပ်ပါ။
+   Setup Wizard ပေါ်လာပါက YourPOS MM ထည့်သွင်းမည့် နေရာ (Destination Location) ကို စစ်ဆေးပြီး **Next** ကို နှိပ်ပါ။
 
    ![Step 2: Setup Wizard Destination Location](images/02_setup_destination.jpg)
 
 3. **ထည့်သွင်းမှု ပြီးဆုံးခြင်း (Step 3: Setup Complete)**
-   ထည့်သွင်းမှု ပြီးဆုံးပါက **Finish** ကို နှိပ်၍ YourPOS ကို စတင်ဖွင့်လှစ်နိုင်ပါပြီ။
+   ထည့်သွင်းမှု ပြီးဆုံးပါက **Finish** ကို နှိပ်၍ YourPOS MM ကို စတင်ဖွင့်လှစ်နိုင်ပါပြီ။
 
-   ![Step 3: Completing the YourPOS Setup Wizard](images/03_setup_complete.jpg)
+   ![Step 3: Completing the YourPOS MM Setup Wizard](images/03_setup_complete.jpg)
 
 #### ၂။ ဆိုင်နှင့် Admin အကောင့် စတင်သတ်မှတ်ခြင်း (Initial Setup)
 
@@ -141,7 +144,7 @@
 
 ## English Overview
 
-Offline-first, white-label Point of Sale (POS) application for **Windows** and **Android** (phones & tablets), built with Flutter, Riverpod, and Drift SQLite.
+**YourPOS MM** is an offline-first, white-label Point of Sale (POS) application for **Windows** and **Android** (phones & tablets), built with Flutter, Riverpod, and Drift SQLite.
 
 ### Shop-Type Adaptive POS (5 Business Presets)
 
@@ -167,6 +170,7 @@ Select your business type during initial setup (or change anytime in Settings) t
   - **Shop-Closed Sale Lock:** Prevents adding items, barcode scanning, or checking out while the shop is closed
 - **Inventory & Bulk Tools**
   - Create/edit/soft-delete products, unique SKU/barcode checks, categories, product images, and low-stock thresholds
+  - Streamlined Inventory toolbar (**Add Product** first on desktop & mobile) and improved **Category** filter dropdown
   - **Bulk CSV / Excel (`.xlsx`) Import & Export** with preview validation and formula-injection escaping
   - **Stock Audit Log & Adjustments** (`restock`, `adjustment`, `damage`, `sale`, `void`, `refund`, `import`)
 - **Shifts & Cash Drawer**
@@ -185,10 +189,12 @@ Select your business type during initial setup (or change anytime in Settings) t
 - **Reports & Expenses**
   - Daily revenue, order count, and low-stock summary
   - Custom date ranges (`Today`, `Week`, `Month`, `All Time`, `Custom`), gross profit, **Operating Expenses** tracking, **Net Profit after Expenses**, payment breakdowns, and top-selling items
-- **Security, Staff & Backup**
-  - Admin & Staff PIN authentication (PBKDF2-HMAC-SHA256 with random 128-bit salt and persistent brute-force lockout)
-  - Safe SQLite WAL mode + `VACUUM INTO` backup & integrity-checked restore
-  - Verified in-app updates via GitHub Releases (`version.json` + SHA-256 verification)
+- **Security, Backup & Updates**
+  - Admin & Staff PIN authentication (PBKDF2-HMAC-SHA256 with random 128-bit salt and persistent brute-force lockout) and RBAC permissions
+  - Safe SQLite WAL mode + `VACUUM INTO` local backup, integrity-checked restore, and **Auto Backup Scheduler**
+  - **Google Drive Backup & Restore** for cloud database backups
+  - **Offline Licensing** with Ed25519-signed license keys
+  - Verified in-app updates via GitHub Releases (`version.json` + SHA-256 verification) and **In-App Feedback Portal** link in About & Support
   - Full **Myanmar (မြန်မာ)** and **English** localization + Light & Dark themes
 
 ---
@@ -233,13 +239,13 @@ lib/
   app/your_pos_app.dart              # Theme, localization & navigation shell
   l10n/                              # EN/MY ARB files & generated localizations
   core/
-    database/                        # Drift SQLite schema v4 (WAL mode) & migrations
-    licensing/                       # License service & state
+    database/                        # Drift SQLite schema (WAL mode) & migrations
+    licensing/                       # Ed25519 offline license service & state
     providers/                       # Riverpod providers & streams
-    printing/                        # Myanmar raster, PDF & LAN ESC/POS printing
+    printing/                        # Myanmar raster, PDF, Bluetooth & LAN ESC/POS printing
     responsive/                      # Mobile / Tablet / Desktop breakpoints
     security/                        # RBAC permissions & access control
-    storage/                         # Media files & safe SQLite backup/restore
+    storage/                         # Media files, local & Google Drive backup/restore
     updates/                         # Verified GitHub Releases in-app updater
     utils/                           # Integer-money helpers & shared widgets
   features/
